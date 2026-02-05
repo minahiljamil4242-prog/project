@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Page Title</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Google_Classroom_Logo.svg/1186px-Google_Classroom_Logo.svg.png">
+
+    <!-- CSS inside the same file -->
+    <style>
+      h1 {
+        text-align: center;
+        padding-top: 50px;
+      }
+
+      #red {
+        width: 1265px;
+        height: 100px;
+        background-color: red;
+      }
+
+      #pink {
+        margin-top: 10px;
+        width: 280px;
+        height: 450px;
+        background-color: pink;
+        float: left;
+      }
+
+      #yellowgreen {
+        margin-top: 10px;
+        width: 970px;
+        height: 450px;
+        background-color: yellowgreen;
+        float: right;
+      }
+
+      #aquamarine {
+        width: 1265px;
+        height: 120px;
+        margin-top: 10px;
+        background-color: aquamarine;
+        clear: both;
+      }
+
+      table {
+        float: right;
+      }
+
+      tr {
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <div id="red">
+      <h1>My First Website</h1>
+    </div>
+
+    <div id="pink">
+      <ul>
+        <li>Playing games</li>
+        <li>Listening to music</li>
+        <li>Cooking/baking</li>
+        <li>Sports</li>
+        <li>Dancing</li>
+      </ul>
+    </div>
+
+    <div id="yellowgreen">
+      <p>
+        My name is Minahil Jamil. I am 20 years old and I live in Pakistan.
+        I am a student who enjoys learning new things and exploring different subjects.
+        In my free time, I like to read books. I am a friendly and hardworking person
+        who always tries to do my best. My goal is to improve myself every day and
+        achieve success in the future.
+      </p>
+
+      <img src="https://www.responsiveclassroom.org/wp-content/uploads/2016/04/DSC_2388.jpg"
+           style="width: 840px; height: 350px;">
+    </div>
+
+    <div id="aquamarine">
+      <a href="https://www.responsiveclassroom.org/responsive-classroom-middle-school/">
+        link to my class website
+      </a>
+
+      <table border="1">
+        <tr>
+          <th>Contact</th>
+          <th>Company</th>
+        </tr>
+        <tr>
+          <td>07622792</td>
+          <td>ndjnklds</td>
+        </tr>
+      </table>
+    </div>
+
+  </body>
+</html>
